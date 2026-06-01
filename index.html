@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hem Srikanth — Portfolio</title>
+    <meta name="description" content="Hem Srikanth — Computer Science Engineering Student | Full-Stack Developer" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav-wrapper glass">
+      <div class="container nav">
+        <a class="logo" href="#">Hem Srikanth</a>
+        <nav>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="hero" class="hero container">
+        <div class="hero-content glass">
+          <h1 class="name">Hem Srikanth</h1>
+          <h2 class="title">Computer Science Engineering Student <span class="sep">|</span> Full-Stack Developer <span class="sep">|</span> Tech Enthusiast</h2>
+          <p class="hero-desc">Passionate Computer Science Engineering student with a strong interest in software development, web technologies, and emerging innovations. Dedicated to building impactful digital solutions and continuously learning new technologies to solve real-world problems.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="resume.pdf" download>Download Resume</a>
+            <a class="btn outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="typing-card glass">
+            <p class="typing">I build modern web apps — <span id="typing"></span><span class="cursor">|</span></p>
+            <ul class="social-inline">
+              <li><a href="https://github.com/hemsrikanth" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a></li>
+              <li><a href="https://linkedin.com/in/hemsrikanth" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="container about">
+        <div class="glass about-grid">
+          <div>
+            <h3>About Me</h3>
+            <p>I am Hem Srikanth, a passionate and dedicated Computer Science Engineering student with a strong interest in software development, web technologies, and problem-solving. I enjoy transforming ideas into practical applications and continuously improving my technical skills through hands-on projects and learning opportunities.</p>
+            <p>Currently pursuing my B.Tech in Computer Science Engineering with a CGPA of <strong>8.81</strong>. My technical expertise includes HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, MySQL, Java, and Python.</p>
+            <p>Beyond academics, I enjoy playing sports, watching movies, and exploring new trends in technology.</p>
+            <div class="about-actions">
+              <a class="btn primary" href="#projects">See Projects</a>
+              <a class="btn" href="resume.pdf" download>Download Resume</a>
+            </div>
+          </div>
+          <div class="stats">
+            <div class="card small glass">
+              <h4>Education</h4>
+              <p>B.Tech — Computer Science Engineering<br/>CGPA: 8.81</p>
+            </div>
+            <div class="card small glass">
+              <h4>Location</h4>
+              <p>India</p>
+            </div>
+            <div class="card small glass">
+              <h4>Contact</h4>
+              <p>Email: your-email@example.com<br/>Phone: +91 XXXXX XXXXX</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="container education">
+        <h3>Education</h3>
+        <div class="timeline glass">
+          <div class="timeline-item">
+            <h4>Bachelor of Technology (B.Tech)</h4>
+            <p>Computer Science Engineering — CGPA: 8.81</p>
+          </div>
+          <div class="timeline-item">
+            <h4>Intermediate (MPC)</h4>
+            <p>Percentage: 89%</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="container skills">
+        <h3>Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-column glass">
+            <h4>Frontend</h4>
+            <div class="skill"><span>HTML5</span><div class="bar" data-percent="95"><div class="fill"></div></div></div>
+            <div class="skill"><span>CSS3</span><div class="bar" data-percent="92"><div class="fill"></div></div></div>
+            <div class="skill"><span>JavaScript</span><div class="bar" data-percent="88"><div class="fill"></div></div></div>
+            <div class="skill"><span>React.js</span><div class="bar" data-percent="82"><div class="fill"></div></div></div>
+          </div>
+          <div class="skill-column glass">
+            <h4>Backend</h4>
+            <div class="skill"><span>Node.js</span><div class="bar" data-percent="85"><div class="fill"></div></div></div>
+            <div class="skill"><span>Express.js</span><div class="bar" data-percent="80"><div class="fill"></div></div></div>
+            <div class="skill"><span>Databases</span><div class="bar" data-percent="83"><div class="fill"></div></div></div>
+            <div class="skill"><span>Java</span><div class="bar" data-percent="78"><div class="fill"></div></div></div>
+          </div>
+          <div class="skill-column glass">
+            <h4>Tools</h4>
+            <div class="skill"><span>Git</span><div class="bar" data-percent="90"><div class="fill"></div></div></div>
+            <div class="skill"><span>GitHub</span><div class="bar" data-percent="88"><div class="fill"></div></div></div>
+            <div class="skill"><span>VS Code</span><div class="bar" data-percent="95"><div class="fill"></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="container projects">
+        <h3>Projects</h3>
+        <div class="projects-grid">
+          <article class="project-card glass">
+            <div class="project-media"></div>
+            <div class="project-body">
+              <h4>Personal Portfolio Website</h4>
+              <p>Designed and developed a responsive personal portfolio website to showcase technical skills, projects, achievements, and contact information with modern UI/UX principles.</p>
+              <p class="tech">HTML • CSS • JavaScript</p>
+              <div class="project-actions"><a class="btn" href="#">View</a></div>
+            </div>
+          </article>
+          <article class="project-card glass">
+            <div class="project-media"></div>
+            <div class="project-body">
+              <h4>Student Management System</h4>
+              <p>Developed a web-based system for managing student records, attendance, academic performance, and administrative operations efficiently.</p>
+              <p class="tech">Java • MySQL</p>
+              <div class="project-actions"><a class="btn" href="#">View</a></div>
+            </div>
+          </article>
+          <article class="project-card glass">
+            <div class="project-media"></div>
+            <div class="project-body">
+              <h4>Movie Recommendation Website</h4>
+              <p>Built a movie recommendation platform that suggests movies based on user interests, ratings, and genres using API integration.</p>
+              <p class="tech">HTML • CSS • JS • APIs</p>
+              <div class="project-actions"><a class="btn" href="#">View</a></div>
+            </div>
+          </article>
+          <article class="project-card glass">
+            <div class="project-media"></div>
+            <div class="project-body">
+              <h4>To-Do List Application</h4>
+              <p>Created a task management application with add, edit, delete, and filter functionality for effective productivity management.</p>
+              <p class="tech">React.js</p>
+              <div class="project-actions"><a class="btn" href="#">View</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Achievements & Timeline -->
+      <section class="container achievements">
+        <h3>Achievements & Timeline</h3>
+        <div class="cards-grid">
+          <div class="card glass">
+            <h4>Academic</h4>
+            <ul>
+              <li>Maintaining 8.81 CGPA in B.Tech Computer Science Engineering</li>
+              <li>Scored 89% in Intermediate (MPC)</li>
+            </ul>
+          </div>
+          <div class="card glass">
+            <h4>Experience</h4>
+            <ul>
+              <li>Learning Full-Stack Development</li>
+              <li>Building Real-World Projects</li>
+              <li>Improving Problem Solving Skills</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="container contact">
+        <h3>Contact</h3>
+        <div class="contact-grid glass">
+          <form id="contact-form" class="contact-form" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" required />
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Send Message</button>
+              <button type="reset" class="btn outline">Reset</button>
+            </div>
+            <p id="form-msg" class="form-msg" aria-live="polite"></p>
+          </form>
+          <div class="contact-info">
+            <div class="card small glass">
+              <h4>Email</h4>
+              <p>your-email@example.com</p>
+            </div>
+            <div class="card small glass">
+              <h4>Phone</h4>
+              <p>+91 XXXXX XXXXX</p>
+            </div>
+            <div class="card small glass">
+              <h4>Profiles</h4>
+              <p><a href="https://linkedin.com/in/hemsrikanth" target="_blank">LinkedIn</a> • <a href="https://github.com/hemsrikanth" target="_blank">GitHub</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button id="scroll-top" aria-label="Scroll to top">↑</button>
+
+    <footer class="site-footer glass">
+      <div class="container footer-grid">
+        <p>© 2026 Hem Srikanth. All Rights Reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
